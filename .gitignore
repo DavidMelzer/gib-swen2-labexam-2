@@ -1,0 +1,28 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+/target/
+.quarkus/
+.quinoa/
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+
+### Node / React (Frontend) ###
+src/main/webapp/node_modules/
+src/main/webapp/dist/
+src/main/webapp/.env.local
+src/main/webapp/.env.development.local
+src/main/webapp/.env.test.local
+src/main/webapp/.env.production.local
+src/main/webapp/npm-debug.log*
+src/main/webapp/yarn-debug.log*
+src/main/webapp/yarn-error.log*
